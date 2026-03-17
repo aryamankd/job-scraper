@@ -1,0 +1,11 @@
+# Output
+listings.csv
+
+# Personal
+Aryaman_Desai_Snow.pdf
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.env
